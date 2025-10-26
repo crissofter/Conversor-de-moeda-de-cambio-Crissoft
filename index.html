@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  S
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Conversor de Moeda de Câmbio Crissoft</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>Conversor de Moedas Crissoft</h1>
+  </header>
+
+  <main>
+
+    <form id="currency-form">
+
+      <label for="from-currency">
+        Converter <b>de</b>
+      </label>
+      <select id="from-currency" name="from-currency">
+        <option value="BRL">R$ Real Brasileiro</option>
+      </select>
+
+      <label for="to-currency">
+        Converter<b>para</b>
+      </label>
+      <select id="to-currency" name="to-currency" class="currency-select">
+        <option value="USD">US$ Dólar Americano</option>
+        <option value="EUR">€ Euro</option>
+      </select>
+
+      <label for="input-currency">valor a ser convertido:</label>
+      
+      <input id="input-currency" class="input-currency" type="number" placeholder="R$ 10.000,00">
+    
+
+    <button class="convert-button" type="button">Converter</button>
+
+    </form>
+
+    
+
+    <section>
+      <div class="currency-box">
+        <img src="./assets/foto-real.png" alt="Logo do Real Brasileiro">
+        <p class="currency">Real</p>
+        <p class="currency-value-to-convert">R$0,00</p>
+      </div>
+
+      <img class="arrow-img" src="./assets/foto-seta.png" alt="Seta indicando conversão">
+
+      <div class="currency-box">
+        <img src="./assets/foto-eua.png" alt="Bandeira dos Estados Unidos">
+        <p class="currency">Dólar Americano (USD)</p>
+        <p class="currency-value">US$0,00</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Crissoft. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
